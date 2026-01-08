@@ -1,4 +1,5 @@
-// بيانات البرامج المحدثة مع التسكين
+
+// بيانات البرامج المحدثة مع التسكين الموحد لمكة والمدينة
 const programsData = {
     1: {
         title: "عمرة رمضان كامل",
@@ -11,22 +12,18 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "صفوة البيت",
-                        address: "محبس الجن - 4 دقائق بالانتقالات من وإلى الحرم",
-                        pricing: {
-                            "خماسي": 68950,
-                            "ثلاثي": 84950
-                        }
+                        address: "محبس الجن - 4 دقائق بالانتقالات من وإلى الحرم"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد",
-                        address: "200 متر من المسجد النبوي",
-                        pricing: {
-                            "ثنائي": 104950,
-                            "رباعي": 73950
-                        }
+                        address: "200 متر من المسجد النبوي"
                     }
-                ]
+                ],
+                pricing: {
+                    "خماسي": 68950,
+                    "ثلاثي": 84950
+                }
             },
             {
                 title: "البرنامج الثاني",
@@ -35,22 +32,18 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "منازل الحور",
-                        address: "شارع إبراهيم الخليل - دقيقتين بالانتقالات من وإلى الحرم",
-                        pricing: {
-                            "ثلاثي": 89958,
-                            "خماسي": 69950
-                        }
+                        address: "شارع إبراهيم الخليل - دقيقتين بالانتقالات من وإلى الحرم"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد",
-                        address: "200 متر من المسجد النبوي",
-                        pricing: {
-                            "ثنائي": 109950,
-                            "رباعي": 75950
-                        }
+                        address: "200 متر من المسجد النبوي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثلاثي": 89958,
+                    "خماسي": 69950
+                }
             }
         ]
     },
@@ -65,31 +58,20 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "صفوة البيت",
-                        address: "محبس الجن - 4 دقائق بالانتقالات من وإلى الحرم",
-                        pricing: {
-                            "ثنائي": 64950,
-                            
-                 "ثلاثي": 57958,
-                 
-                 "رباعي": 52950,
-                           
-                 "خماسي": 49950,
-                        }
+                        address: "محبس الجن - 4 دقائق بالانتقالات من وإلى الحرم"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد",
-                        address: "200 متر من المسجد النبوي",
-                        pricing: {
-                            "ثنائي": 64950,
-                            
-                 "ثلاثي": 57950,
-                 
-                 "رباعي": 52950,
-                            "خماسي": 49950,
-                        }
+                        address: "200 متر من المسجد النبوي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 64950,
+                    "ثلاثي": 57958,
+                    "رباعي": 52950,
+                    "خماسي": 49950
+                }
             },
             {
                 title: "البرنامج الثاني",
@@ -98,30 +80,20 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "منازل الحور",
-                        address: "شارع إبراهيم الخليل - دقيقتين بالانتقالات من وإلى الحرم",
-                        pricing: {
-                            "ثنائي": 70950,
-                            "ثلاثي": 60950,
-                 
-                 "رباعي": 54950,
-                 
-                 "خماسي": 51950,
-                        }
+                        address: "شارع إبراهيم الخليل - دقيقتين بالانتقالات من وإلى الحرم"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد",
-                        address: "200 متر من المسجد النبوي",
-                        pricing: {
-                            "ثنائي": 70950,
-                            "ثلاثي": 60950,
-                            
-                 "رباعي": 54950,
-                 
-                 "خماسي": 51950,
-                        }
+                        address: "200 متر من المسجد النبوي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 70950,
+                    "ثلاثي": 60950,
+                    "رباعي": 54950,
+                    "خماسي": 51950
+                }
             },
             {
                 title: "البرنامج الثالث",
@@ -130,24 +102,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "نزيل المشاعر",
-                        address: "شارع إبراهيم الخليل - 1000 متر من الحرم المكي",
-                        pricing: {
-                            "ثنائي": 74958,
-                            "ثلاثي": 64950,
-                            "رباعي": 56958
-                        }
+                        address: "شارع إبراهيم الخليل - 1000 متر من الحرم المكي"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد",
-                        address: "200 متر من المسجد النبوي",
-                        pricing: {
-                            "ثنائي": 74958,
-                            "ثلاثي": 64950,
-                            "رباعي": 56958
-                        }
+                        address: "200 متر من المسجد النبوي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 74958,
+                    "ثلاثي": 64950,
+                    "رباعي": 56958
+                }
             }
         ]
     },
@@ -162,25 +129,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "لؤلؤة التوفيق",
-                        address: "إبراهيم الخليل",
-                        pricing: {
-                            "ثنائي": 102000,
-                            "ثلاثي": 82000,
-                            "رباعي": 73000,
-                            "خماسي": 66000
-                        }
+                        address: "إبراهيم الخليل"
                     },
                     {
                         city: "المدينة",
-                        name: "مركزية غربية",
-                        pricing: {
-                            "ثنائي": 102000,
-                            "ثلاثي": 82000,
-                            "رباعي": 73000,
-                            "خماسي": 66000
-                        }
+                        name: "مركزية غربية"
                     }
                 ],
+                pricing: {
+                    "ثنائي": 102000,
+                    "ثلاثي": 82000,
+                    "رباعي": 73000,
+                    "خماسي": 66000
+                },
                 note: "مدة الإقامة للكل الشهر كامل يبدأ من 5 رمضان والعودة 10 شوال"
             },
             {
@@ -190,25 +151,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "نجمة أجياد",
-                        address: "شارع أجياد",
-                        pricing: {
-                            "ثنائي": 102000,
-                            "ثلاثي": 82000,
-                            "رباعي": 73000,
-                            "خماسي": 67000
-                        }
+                        address: "شارع أجياد"
                     },
                     {
                         city: "المدينة",
-                        name: "مركزية غربية",
-                        pricing: {
-                            "ثنائي": 102000,
-                            "ثلاثي": 82000,
-                            "رباعي": 73000,
-                            "خماسي": 67000
-                        }
+                        name: "مركزية غربية"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 102000,
+                    "ثلاثي": 82000,
+                    "رباعي": 73000,
+                    "خماسي": 67000
+                }
             }
         ]
     },
@@ -222,24 +177,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "منازل الحور",
-                        nights: "5 ليالي",
-                        pricing: {
-                            "ثنائي": 38950,
-                            "ثلاثي": 35500,
-                            "رباعي": 33950
-                        }
+                        nights: "5 ليالي"
                     },
                     {
                         city: "المدينة",
                         name: "مآثر الأندلس",
-                        nights: "ليلتين",
-                        pricing: {
-                            "ثنائي": 38950,
-                            "ثلاثي": 35500,
-                            "رباعي": 33950
-                        }
+                        nights: "ليلتين"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 38950,
+                    "ثلاثي": 35500,
+                    "رباعي": 33950
+                }
             },
             {
                 title: "البرنامج الثاني",
@@ -247,24 +197,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "فوكو",
-                        nights: "5 ليالي",
-                        pricing: {
-                            "ثنائي": 45950,
-                            "ثلاثي": 40950,
-                            "رباعي": 38500
-                        }
+                        nights: "5 ليالي"
                     },
                     {
                         city: "المدينة",
                         name: "مآثر الأندلس",
-                        nights: "ليلتين",
-                        pricing: {
-                            "ثنائي": 45950,
-                            "ثلاثي": 40950,
-                            "رباعي": 38500
-                        }
+                        nights: "ليلتين"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 45950,
+                    "ثلاثي": 40950,
+                    "رباعي": 38500
+                }
             },
             {
                 title: "البرنامج الثالث",
@@ -272,24 +217,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "سما المقام",
-                        nights: "5 ليالي",
-                        pricing: {
-                            "ثنائي": 46950,
-                            "ثلاثي": 41950,
-                            "رباعي": 39500
-                        }
+                        nights: "5 ليالي"
                     },
                     {
                         city: "المدينة",
                         name: "مآثر الأندلس",
-                        nights: "ليلتين",
-                        pricing: {
-                            "ثنائي": 46950,
-                            "ثلاثي": 41950,
-                            "رباعي": 39500
-                        }
+                        nights: "ليلتين"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 46950,
+                    "ثلاثي": 41950,
+                    "رباعي": 39500
+                }
             },
             {
                 title: "البرنامج الرابع",
@@ -297,24 +237,19 @@ const programsData = {
                     {
                         city: "مكة",
                         name: "تارا الياسمين",
-                        nights: "5 ليالي",
-                        pricing: {
-                            "ثنائي": 46950,
-                            "ثلاثي": 41950,
-                            "رباعي": 39500
-                        }
+                        nights: "5 ليالي"
                     },
                     {
                         city: "المدينة",
                         name: "مآثر",
-                        nights: "ليلتين",
-                        pricing: {
-                            "ثنائي": 46950,
-                            "ثلاثي": 41950,
-                            "رباعي": 39500
-                        }
+                        nights: "ليلتين"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 46950,
+                    "ثلاثي": 41950,
+                    "رباعي": 39500
+                }
             }
         ]
     },
@@ -329,25 +264,20 @@ const programsData = {
                         city: "مكة",
                         name: "صفوة البيت أو أرقان بكة",
                         address: "محبس الجن - 4 دقائق بالانتقالات من وإلى الحرم على مدار الساعة",
-                        nights: "11 ليلة",
-                        pricing: {
-                            "ثنائي": 43950,
-                            "ثلاثي": 40950,
-                            "رباعي": 37950
-                        }
+                        nights: "11 ليلة"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد أو ما يماثله",
                         address: "المركزية الغربية - 200 متر من المسجد النبوي",
-                        nights: "3 ليالي",
-                        pricing: {
-                            "ثنائي": 43950,
-                            "ثلاثي": 40950,
-                            "رباعي": 37950
-                        }
+                        nights: "3 ليالي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 43950,
+                    "ثلاثي": 40950,
+                    "رباعي": 37950
+                }
             },
             {
                 title: "الاقتصادي",
@@ -356,25 +286,20 @@ const programsData = {
                         city: "مكة",
                         name: "نزيل المشاعر",
                         address: "شارع إبراهيم الخليل - 1000 متر من بلاط الحرم",
-                        nights: "11 ليلة",
-                        pricing: {
-                            "ثنائي": 47450,
-                            "ثلاثي": 43450,
-                            "رباعي": 39450
-                        }
+                        nights: "11 ليلة"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد أو ما يماثله",
                         address: "المركزية الغربية - 200 متر من المسجد النبوي",
-                        nights: "3 ليالي",
-                        pricing: {
-                            "ثنائي": 47450,
-                            "ثلاثي": 43450,
-                            "رباعي": 39450
-                        }
+                        nights: "3 ليالي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 47450,
+                    "ثلاثي": 43450,
+                    "رباعي": 39450
+                }
             },
             {
                 title: "السياحي",
@@ -383,25 +308,20 @@ const programsData = {
                         city: "مكة",
                         name: "البتول أجياد",
                         address: "شارع أجياد - دقيقتين بالانتقالات من وإلى الحرم على مدار الساعة",
-                        nights: "11 ليلة",
-                        pricing: {
-                            "ثنائي": 49450,
-                            "ثلاثي": 43950,
-                            "رباعي": 39950
-                        }
+                        nights: "11 ليلة"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد أو ما يماثله",
                         address: "المركزية الغربية - 200 متر من المسجد النبوي",
-                        nights: "3 ليالي",
-                        pricing: {
-                            "ثنائي": 49450,
-                            "ثلاثي": 43950,
-                            "رباعي": 39950
-                        }
+                        nights: "3 ليالي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 49450,
+                    "ثلاثي": 43950,
+                    "رباعي": 39950
+                }
             },
             {
                 title: "المميز عند الطيار",
@@ -410,25 +330,20 @@ const programsData = {
                         city: "مكة",
                         name: "أعمار المنار",
                         address: "شارع إبراهيم الخليل - 500 متر من بلاط الحرم",
-                        nights: "10 ليالي",
-                        pricing: {
-                            "ثنائي": 58450,
-                            "ثلاثي": 49450,
-                            "رباعي": 44450
-                        }
+                        nights: "10 ليالي"
                     },
                     {
                         city: "المدينة",
                         name: "بلازا إن أحد أو ما يماثله",
                         address: "المركزية الغربية - 200 متر من المسجد النبوي",
-                        nights: "4 ليالي",
-                        pricing: {
-                            "ثنائي": 58450,
-                            "ثلاثي": 49450,
-                            "رباعي": 44450
-                        }
+                        nights: "4 ليالي"
                     }
-                ]
+                ],
+                pricing: {
+                    "ثنائي": 58450,
+                    "ثلاثي": 49450,
+                    "رباعي": 44450
+                }
             }
         ]
     }
@@ -447,16 +362,18 @@ document.addEventListener('DOMContentLoaded', function() {
     const hamburger = document.querySelector('.hamburger');
     const navMenu = document.querySelector('.nav-menu');
     
-    hamburger.addEventListener('click', function() {
-        navMenu.classList.toggle('active');
-        this.classList.toggle('active');
-    });
+    if (hamburger) {
+        hamburger.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            this.classList.toggle('active');
+        });
+    }
     
     // إغلاق القائمة عند النقر على رابط
     document.querySelectorAll('.nav-link').forEach(link => {
         link.addEventListener('click', function() {
-            navMenu.classList.remove('active');
-            hamburger.classList.remove('active');
+            if (navMenu) navMenu.classList.remove('active');
+            if (hamburger) hamburger.classList.remove('active');
         });
     });
     
@@ -470,16 +387,25 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     // فتح الحجز من زر الحجز في المنيو
-    document.querySelector('.booking-btn').addEventListener('click', function(e) {
-        e.preventDefault();
-        document.getElementById('programs').scrollIntoView({ behavior: 'smooth' });
-    });
+    const bookingBtn = document.querySelector('.booking-btn');
+    if (bookingBtn) {
+        bookingBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.getElementById('programs').scrollIntoView({ behavior: 'smooth' });
+        });
+    }
     
     // إغلاق نافذة الحجز
-    document.querySelector('.close-modal').addEventListener('click', closeModal);
+    const closeModalBtn = document.querySelector('.close-modal');
+    if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', closeModal);
+    }
     
     // إغلاق نافذة الصورة
-    document.querySelector('.close-image-modal').addEventListener('click', closeImageModal);
+    const closeImageModalBtn = document.querySelector('.close-image-modal');
+    if (closeImageModalBtn) {
+        closeImageModalBtn.addEventListener('click', closeImageModal);
+    }
     
     // إغلاق النافذة عند النقر خارجها
     window.addEventListener('click', function(e) {
@@ -520,16 +446,20 @@ function openImageModal(imageSrc) {
     const imageModal = document.getElementById('image-modal');
     const zoomedImage = document.getElementById('zoomed-image');
     
-    zoomedImage.src = imageSrc;
-    imageModal.style.display = 'block';
-    document.body.style.overflow = 'hidden';
+    if (imageModal && zoomedImage) {
+        zoomedImage.src = imageSrc;
+        imageModal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+    }
 }
 
 // إغلاق نافذة تكبير الصورة
 function closeImageModal() {
     const imageModal = document.getElementById('image-modal');
-    imageModal.style.display = 'none';
-    document.body.style.overflow = 'auto';
+    if (imageModal) {
+        imageModal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
 }
 
 // إضافة تأثيرات التمرير
@@ -559,7 +489,9 @@ function initPhoneLinks() {
         link.addEventListener('click', function(e) {
             e.preventDefault();
             const phoneNumber = this.textContent.trim().replace(/\D/g, '');
-            window.location.href = `tel:${phoneNumber}`;
+            if (phoneNumber) {
+                window.location.href = `tel:${phoneNumber}`;
+            }
         });
     });
 }
@@ -571,14 +503,25 @@ function openBookingModal(programIndex) {
     const modalBody = document.getElementById('modal-body');
     
     const program = programsData[programIndex];
+    if (!program) return;
+    
     userData.program = program.title;
-    modalTitle.textContent = `حجز ${program.title}`;
+    
+    if (modalTitle) {
+        modalTitle.textContent = `حجز ${program.title}`;
+    }
     
     // إنشاء محتوى النافذة
     let content = '';
     let totalPriceContainer = '';
     
     program.programs.forEach((subProgram, index) => {
+        // إيجاد فنادق مكة والمدينة
+        let mekkaHotel = subProgram.hotels.find(h => h.city === "مكة");
+        let medinaHotel = subProgram.hotels.find(h => h.city === "المدينة");
+        
+        if (!mekkaHotel || !medinaHotel) return;
+        
         content += `
             <div class="program-details" data-program-index="${programIndex}" data-subprogram-index="${index}">
                 <h3 style="color: var(--dark-gray); margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--off-white); display: flex; align-items: center; gap: 10px;">
@@ -590,47 +533,60 @@ function openBookingModal(programIndex) {
                 </div>` : ''}
                 
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 25px;">
-        `;
-        
-        // عرض الفنادق
-        if (subProgram.hotels) {
-            subProgram.hotels.forEach(hotel => {
-                content += `
                     <div style="background: var(--off-white); padding: 20px; border-radius: 10px; border: 2px solid #e5e7eb; transition: all 0.3s ease;">
                         <h4 style="color: var(--dark-gray); margin-bottom: 15px; font-size: 1.1rem; display: flex; align-items: center; gap: 10px;">
-                            <i class="fas fa-hotel" style="color: var(--primary-blue);"></i> فندق ${hotel.city}
+                            <i class="fas fa-hotel" style="color: var(--primary-blue);"></i> تفاصيل الفنادق (مكة والمدينة معًا)
                         </h4>
-                        <p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
-                            <i class="fas fa-signature" style="color: var(--primary-blue); width: 20px;"></i> <strong>اسم الفندق:</strong> ${hotel.name}
-                        </p>
-                        ${hotel.address ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
-                            <i class="fas fa-map-marker-alt" style="color: var(--primary-blue); width: 20px;"></i> <strong>العنوان:</strong> ${hotel.address}
-                        </p>` : ''}
-                        ${hotel.nights ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
-                            <i class="fas fa-moon" style="color: var(--primary-blue); width: 20px;"></i> <strong>مدة الإقامة:</strong> ${hotel.nights}
-                        </p>` : ''}
-                `;
-                
-                // عرض خيارات التسكين
-                if (hotel.pricing) {
-                    content += `
+                        
+                        <div style="margin-bottom: 20px;">
+                            <h5 style="color: var(--primary-blue); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-kaaba"></i> مكة المكرمة:
+                            </h5>
+                            <p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-signature" style="color: var(--primary-blue); width: 20px;"></i> <strong>اسم الفندق:</strong> ${mekkaHotel.name}
+                            </p>
+                            ${mekkaHotel.address ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--primary-blue); width: 20px;"></i> <strong>العنوان:</strong> ${mekkaHotel.address}
+                            </p>` : ''}
+                            ${mekkaHotel.nights ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-moon" style="color: var(--primary-blue); width: 20px;"></i> <strong>مدة الإقامة:</strong> ${mekkaHotel.nights}
+                            </p>` : ''}
+                        </div>
+                        
+                        <div>
+                            <h5 style="color: var(--primary-blue); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-mosque"></i> المدينة المنورة:
+                            </h5>
+                            <p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-signature" style="color: var(--primary-blue); width: 20px;"></i> <strong>اسم الفندق:</strong> ${medinaHotel.name}
+                            </p>
+                            ${medinaHotel.address ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--primary-blue); width: 20px;"></i> <strong>العنوان:</strong> ${medinaHotel.address}
+                            </p>` : ''}
+                            ${medinaHotel.nights ? `<p style="color: var(--secondary-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                                <i class="fas fa-moon" style="color: var(--primary-blue); width: 20px;"></i> <strong>مدة الإقامة:</strong> ${medinaHotel.nights}
+                            </p>` : ''}
+                        </div>
+        `;
+        
+        // عرض خيارات التسكين (المشتركة بين مكة والمدينة)
+        if (subProgram.pricing) {
+            content += `
                         <div style="margin: 20px 0;">
                             <p style="margin-top: 15px; font-weight: bold; color: var(--dark-gray); display: flex; align-items: center; gap: 8px;">
-                                <i class="fas fa-users" style="color: var(--primary-blue);"></i> اختر نوع التسكين (سعر الفرد الواحد):
+                                <i class="fas fa-users" style="color: var(--primary-blue);"></i> اختر نوع التسكين (سعر الفرد الواحد يشمل مكة والمدينة):
                             </p>
-                    `;
-                    
-                    // عرض جميع خيارات التسكين المتاحة
-                    Object.keys(hotel.pricing).forEach(key => {
-                        const price = hotel.pricing[key];
-                        content += `
+            `;
+            
+            // عرض جميع خيارات التسكين المتاحة
+            Object.keys(subProgram.pricing).forEach(key => {
+                const price = subProgram.pricing[key];
+                content += `
                             <div class="tskeen-option" 
                                  data-program="${programIndex}" 
                                  data-subprogram="${index}" 
-                                 data-city="${hotel.city}" 
                                  data-tskeen="${key}" 
                                  data-price="${price}" 
-                                 data-hotelname="${hotel.name}"
                                  data-programtitle="${subProgram.title}"
                                  style="display: flex; justify-content: space-between; align-items: center; padding: 12px; margin-bottom: 10px; background: var(--white); border-radius: 8px; border: 1px solid #d1d5db; cursor: pointer; transition: all 0.3s ease;">
                                 <span style="display: flex; align-items: center; gap: 8px;">
@@ -638,27 +594,25 @@ function openBookingModal(programIndex) {
                                 </span>
                                 <span class="price" style="font-weight: bold; color: var(--dark-gray); font-size: 1.1rem;">${price.toLocaleString()} جنيه للفرد</span>
                             </div>
-                        `;
-                    });
-                    
-                    content += `</div>`;
-                }
-                
-                content += `</div>`;
+                `;
             });
+            
+            content += `</div>`;
+        }
+        
+        content += `</div></div>`;
+        
+        if (subProgram.note) {
+            content += `
+                <div style="background: #fff3cd; padding: 15px; border-radius: 8px; margin-top: 20px; border-right: 4px solid #ffc107;">
+                    <p style="color: #856404; margin: 0; display: flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-star" style="color: #ffc107;"></i> ${subProgram.note}
+                    </p>
+                </div>
+            `;
         }
         
         content += `
-                </div>
-                
-                ${subProgram.note ? `
-                    <div style="background: #fff3cd; padding: 15px; border-radius: 8px; margin-top: 20px; border-right: 4px solid #ffc107;">
-                        <p style="color: #856404; margin: 0; display: flex; align-items: center; gap: 8px;">
-                            <i class="fas fa-star" style="color: #ffc107;"></i> ${subProgram.note}
-                        </p>
-                    </div>
-                ` : ''}
-                
                 <div class="subprogram-summary" style="display: none; margin-top: 20px; padding: 15px; background: #f0f9ff; border-radius: 8px; border-right: 4px solid var(--primary-blue);">
                     <h4 style="color: var(--dark-gray); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
                         <i class="fas fa-calculator"></i> ملخص الاختيار
@@ -708,10 +662,7 @@ function openBookingModal(programIndex) {
                 </div>
             </div>
         </div>
-    `;
-    
-    // إضافة زر إرسال عبر واتساب
-    content += `
+        
         <div style="margin-top: 30px;">
             <button id="send-whatsapp" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); color: white; padding: 15px 30px; border-radius: 12px; font-weight: 600; font-size: 1.1rem; margin-top: 25px; transition: all 0.3s ease; border: none; cursor: pointer;">
                 <i class="fab fa-whatsapp"></i> إرسال الحجز عبر واتساب
@@ -722,71 +673,92 @@ function openBookingModal(programIndex) {
         </div>
     `;
     
-    modalBody.innerHTML = content;
-    modal.style.display = 'block';
-    document.body.style.overflow = 'hidden';
+    if (modalBody) {
+        modalBody.innerHTML = content;
+    }
     
-    // إضافة أحداث النقر لخيارات التسكين
-    document.querySelectorAll('.tskeen-option').forEach(option => {
-        option.addEventListener('click', function() {
-            const programIndex = this.getAttribute('data-program');
-            const subProgramIndex = this.getAttribute('data-subprogram');
-            const city = this.getAttribute('data-city');
-            const tskeen = this.getAttribute('data-tskeen');
-            const price = parseFloat(this.getAttribute('data-price'));
-            const hotelName = this.getAttribute('data-hotelname');
-            const programTitle = this.getAttribute('data-programtitle');
-            
-            // إزالة التحديد من جميع الخيارات في نفس الفندق
-            let selector = `.tskeen-option[data-program="${programIndex}"][data-subprogram="${subProgramIndex}"][data-city="${city}"]`;
-            document.querySelectorAll(selector).forEach(opt => {
-                opt.style.background = 'var(--white)';
-                opt.style.borderColor = '#d1d5db';
+    if (modal) {
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+    }
+    
+    // إضافة أحداث النقر لخيارات التسكين بعد تحميل المحتوى
+    setTimeout(() => {
+        document.querySelectorAll('.tskeen-option').forEach(option => {
+            option.addEventListener('click', function() {
+                handleTskeenSelection(this);
             });
-            
-            // تحديد الخيار الحالي
-            this.style.background = 'var(--light-blue)';
-            this.style.borderColor = 'var(--primary-blue)';
-            
-            // حفظ الاختيار
-            if (!selectedOptions[programIndex]) selectedOptions[programIndex] = {};
-            if (!selectedOptions[programIndex][subProgramIndex]) selectedOptions[programIndex][subProgramIndex] = {};
-            
-            selectedOptions[programIndex][subProgramIndex][city] = {
-                tskeen: tskeen,
-                pricePerPerson: price, // هذا هو السعر النهائي للفرد الواحد
-                hotelName: hotelName,
-                programTitle: programTitle
-            };
-            
-            // تحديث ملخص البرنامج الفرعي
-            updateSubProgramSummary(programIndex, subProgramIndex, city, tskeen, price);
-            
-            // حساب وتحديث السعر الإجمالي للفرد
-            updateTotalPrice();
         });
+        
+        // إضافة حدث النقر لزر واتساب
+        const whatsappBtn = document.getElementById('send-whatsapp');
+        if (whatsappBtn) {
+            whatsappBtn.addEventListener('click', function() {
+                sendViaWhatsApp(programIndex);
+            });
+        }
+        
+        // إضافة أحداث التحقق من المدخلات
+        const nameInput = document.getElementById('user-name');
+        const phoneInput = document.getElementById('user-phone');
+        
+        if (nameInput) {
+            nameInput.addEventListener('input', validateName);
+        }
+        if (phoneInput) {
+            phoneInput.addEventListener('input', validatePhone);
+        }
+    }, 100);
+}
+
+// التعامل مع اختيار نوع التسكين
+function handleTskeenSelection(element) {
+    const programIndex = element.getAttribute('data-program');
+    const subProgramIndex = element.getAttribute('data-subprogram');
+    const tskeen = element.getAttribute('data-tskeen');
+    const price = parseFloat(element.getAttribute('data-price'));
+    const programTitle = element.getAttribute('data-programtitle');
+    
+    // إزالة التحديد من جميع الخيارات في نفس البرنامج الفرعي
+    let selector = `.tskeen-option[data-program="${programIndex}"][data-subprogram="${subProgramIndex}"]`;
+    document.querySelectorAll(selector).forEach(opt => {
+        opt.style.background = 'var(--white)';
+        opt.style.borderColor = '#d1d5db';
     });
     
-    // إضافة حدث النقر لزر واتساب
-    document.getElementById('send-whatsapp').addEventListener('click', function() {
-        sendViaWhatsApp(programIndex);
-    });
+    // تحديد الخيار الحالي
+    element.style.background = 'var(--light-blue)';
+    element.style.borderColor = 'var(--primary-blue)';
     
-    // إضافة أحداث التحقق من المدخلات
-    document.getElementById('user-name').addEventListener('input', validateName);
-    document.getElementById('user-phone').addEventListener('input', validatePhone);
+    // حفظ الاختيار
+    if (!selectedOptions[programIndex]) selectedOptions[programIndex] = {};
+    if (!selectedOptions[programIndex][subProgramIndex]) selectedOptions[programIndex][subProgramIndex] = {};
+    
+    selectedOptions[programIndex][subProgramIndex] = {
+        tskeen: tskeen,
+        pricePerPerson: price,
+        programTitle: programTitle
+    };
+    
+    // تحديث ملخص البرنامج الفرعي
+    updateSubProgramSummary(programIndex, subProgramIndex, tskeen, price);
+    
+    // حساب وتحديث السعر الإجمالي للفرد
+    updateTotalPrice();
 }
 
 // تحديث ملخص البرنامج الفرعي
-function updateSubProgramSummary(programIndex, subProgramIndex, city, tskeen, price) {
+function updateSubProgramSummary(programIndex, subProgramIndex, tskeen, price) {
     const summaryDiv = document.getElementById(`summary-${programIndex}-${subProgramIndex}`);
-    const summaryContainer = summaryDiv.closest('.subprogram-summary');
+    const summaryContainer = summaryDiv ? summaryDiv.closest('.subprogram-summary') : null;
+    
+    if (!summaryDiv || !summaryContainer) return;
     
     let summaryHTML = `
         <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
             <div>
-                <strong>${city}:</strong> ${tskeen}<br>
-                <small style="color: var(--secondary-gray);">سعر الفرد الواحد</small>
+                <strong>نوع التسكين:</strong> ${tskeen}<br>
+                <small style="color: var(--secondary-gray);">يشمل الإقامة في مكة والمدينة</small>
             </div>
             <strong>${price.toLocaleString()} جنيه</strong>
         </div>
@@ -802,13 +774,13 @@ function updateTotalPrice() {
     const totalPriceContainer = document.getElementById('total-price-container');
     const totalPriceAmount = document.getElementById('total-price-amount');
     
-    // جمع أسعار الفنادق المختارة (سعر الفرد الواحد)
+    if (!totalPriceContainer || !totalPriceAmount) return;
+    
+    // جمع أسعار البرامج الفرعية المختارة
     for (const programIndex in selectedOptions) {
         for (const subProgramIndex in selectedOptions[programIndex]) {
-            for (const city in selectedOptions[programIndex][subProgramIndex]) {
-                const selection = selectedOptions[programIndex][subProgramIndex][city];
-                totalPricePerPerson += selection.pricePerPerson;
-            }
+            const selection = selectedOptions[programIndex][subProgramIndex];
+            totalPricePerPerson += selection.pricePerPerson;
         }
     }
     
@@ -824,6 +796,9 @@ function updateTotalPrice() {
 function validateName() {
     const nameInput = document.getElementById('user-name');
     const errorElement = document.getElementById('name-error');
+    
+    if (!nameInput || !errorElement) return false;
+    
     const name = nameInput.value.trim();
     
     if (name.length < 3) {
@@ -842,6 +817,9 @@ function validateName() {
 function validatePhone() {
     const phoneInput = document.getElementById('user-phone');
     const errorElement = document.getElementById('phone-error');
+    
+    if (!phoneInput || !errorElement) return false;
+    
     const phone = phoneInput.value.trim();
     
     const phoneRegex = /^01[0-9]{9}$/;
@@ -861,14 +839,16 @@ function validatePhone() {
 // إغلاق نافذة الحجز
 function closeModal() {
     const modal = document.getElementById('booking-modal');
-    modal.style.display = 'none';
-    document.body.style.overflow = 'auto';
-    selectedOptions = {};
-    userData = {
-        name: '',
-        phone: '',
-        program: ''
-    };
+    if (modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+        selectedOptions = {};
+        userData = {
+            name: '',
+            phone: '',
+            program: ''
+        };
+    }
 }
 
 // إرسال الحجز عبر واتساب مع جميع التفاصيل
@@ -883,6 +863,8 @@ function sendViaWhatsApp(programIndex) {
     }
     
     const program = programsData[programIndex];
+    if (!program) return;
+    
     let message = `📋 *حجز جديد - شركة سبوت ترافل*\n`;
     message += `══════════════════════\n\n`;
     
@@ -915,26 +897,39 @@ function sendViaWhatsApp(programIndex) {
                     message += `${subProgram.description}\n`;
                 }
                 
-                // عرض خيارات الفنادق المختارة
+                // عرض تفاصيل الفنادق
                 if (subProgram.hotels) {
-                    subProgram.hotels.forEach(hotel => {
-                        const hotelSelection = selection[hotel.city];
-                        if (hotelSelection) {
-                            message += `\n🏨 *فندق ${hotel.city}:*\n`;
-                            message += `- اسم الفندق: ${hotel.name}\n`;
-                            if (hotel.address) {
-                                message += `- العنوان: ${hotel.address}\n`;
-                            }
-                            if (hotel.nights) {
-                                message += `- مدة الإقامة: ${hotel.nights}\n`;
-                            }
-                            
-                            totalPricePerPerson += hotelSelection.pricePerPerson;
-                            
-                            message += `- نوع التسكين: ${hotelSelection.tskeen}\n`;
-                            message += `- سعر الفرد الواحد: ${hotelSelection.pricePerPerson.toLocaleString()} جنيه\n`;
+                    let mekkaHotel = subProgram.hotels.find(h => h.city === "مكة");
+                    let medinaHotel = subProgram.hotels.find(h => h.city === "المدينة");
+                    
+                    if (mekkaHotel && medinaHotel) {
+                        message += `\n🏨 *فندق مكة المكرمة:*\n`;
+                        message += `- اسم الفندق: ${mekkaHotel.name}\n`;
+                        if (mekkaHotel.address) {
+                            message += `- العنوان: ${mekkaHotel.address}\n`;
                         }
-                    });
+                        if (mekkaHotel.nights) {
+                            message += `- مدة الإقامة: ${mekkaHotel.nights}\n`;
+                        }
+                        
+                        message += `\n🕌 *فندق المدينة المنورة:*\n`;
+                        message += `- اسم الفندق: ${medinaHotel.name}\n`;
+                        if (medinaHotel.address) {
+                            message += `- العنوان: ${medinaHotel.address}\n`;
+                        }
+                        if (medinaHotel.nights) {
+                            message += `- مدة الإقامة: ${medinaHotel.nights}\n`;
+                        }
+                    }
+                    
+                    totalPricePerPerson += selection.pricePerPerson;
+                    
+                    message += `\n👥 *نوع التسكين المشترك:* ${selection.tskeen}\n`;
+                    message += `💰 *سعر الفرد الواحد (يشمل مكة والمدينة):* ${selection.pricePerPerson.toLocaleString()} جنيه\n`;
+                }
+                
+                if (subProgram.note) {
+                    message += `\n📝 *ملاحظة:* ${subProgram.note}\n`;
                 }
                 
                 message += `\n`;
@@ -949,7 +944,7 @@ function sendViaWhatsApp(programIndex) {
     }
     
     // إضافة الإجمالي
-    message += `💰 *إجمالي السعر للفرد:* ${totalPricePerPerson.toLocaleString()} جنيه\n\n`;
+    message += `💰 *إجمالي السعر للفرد (يشمل مكة والمدينة):* ${totalPricePerPerson.toLocaleString()} جنيه\n\n`;
     
     // توقيت إرسال الرسالة
     const now = new Date();
