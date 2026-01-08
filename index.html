@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spot Travel - برامج العمرة المميزة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar animate__animated animate__fadeInDown">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="logo.jpg" alt="Spot Travel Logo" class="logo-img">
+                </div>
+                
+                <!-- قائمة التنقل -->
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> <span>الرئيسية</span></a></li>
+                    <li><a href="#programs" class="nav-link"><i class="fas fa-suitcase-rolling"></i> <span>برامج العمرة</span></a></li>
+                    <li><a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> <span>عن الشركة</span></a></li>
+                    <li><a href="#booking" class="nav-link booking-btn"><i class="fas fa-calendar-check"></i> <span>حجز عمرة</span></a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="tel:01556734500" class="call-btn">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>اتصل بنا</span>
+                    </a>
+                </div>
+                
+                <!-- زر القائمة للهواتف -->
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- هيرو سيكشن -->
+    <section id="home" class="hero-section animate__animated animate__fadeIn">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">سبوت ترافل</span>
+                    <br>
+                    رحلة عمرة لا تنسى
+                </h1>
+                <p class="hero-subtitle">نقدم لك أفضل برامج العمرة بأسعار تنافسية وخدمات متميزة</p>
+                <a href="#programs" class="hero-btn">
+                    استعرض البرامج <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+        <div class="floating-icon">
+            <i class="fas fa-kaaba"></i>
+        </div>
+    </section>
+
+    <!-- قسم العروض -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2 class="section-title">برامج العمرة المميزة</h2>
+                <p class="section-subtitle">اختر البرنامج المناسب لك واستمتع برحلة عمرة لا تنسى</p>
+            </div>
+            
+            <div class="programs-grid">
+                <!-- برنامج 1 -->
+                <div class="program-card animate__animated animate__fadeInUp" data-program="عمرة رمضان كامل" data-wow-delay="0.1s">
+                    <div class="card-img">
+                        <img src="12.jpg" alt="عمرة رمضان كامل" class="program-image">
+                        <div class="card-overlay">
+                            <span class="duration">شهر كامل</span>
+                        </div>
+                        <button class="zoom-btn" data-image="12.jpg">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <h3>عمرة رمضان كامل</h3>
+                        <p class="card-desc">أفضل برنامج لشهر رمضان المبارك</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-hotel"></i> فنادق 5 نجوم</span>
+                            <span><i class="fas fa-car"></i> نقل مميز</span>
+                            <span><i class="fas fa-utensils"></i> إفطار وسحور</span>
+                        </div>
+                        <a href="#" class="card-btn book-btn" data-program-index="1">
+                            احجز الآن <i class="fas fa-calendar-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- برنامج 2 -->
+                <div class="program-card animate__animated animate__fadeInUp" data-program="عمرتين في عمرة" data-wow-delay="0.2s">
+                    <div class="card-img">
+                        <img src="1_2.jpg" alt="عمرتين في عمرة" class="program-image">
+                        <div class="card-overlay">
+                            <span class="duration">عمرتين</span>
+                        </div>
+                        <button class="zoom-btn" data-image="1_2.jpg">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <h3>عمرتين في عمرة</h3>
+                        <p class="card-desc">أداء عمرتين في رحلة واحدة</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-hotel"></i> فنادق فاخرة</span>
+                            <span><i class="fas fa-car"></i> نقل فاخر</span>
+                            <span><i class="fas fa-compass"></i> جولات سياحية</span>
+                        </div>
+                        <a href="#" class="card-btn book-btn" data-program-index="2">
+                            احجز الآن <i class="fas fa-calendar-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- برنامج 3 -->
+                <div class="program-card animate__animated animate__fadeInUp" data-program="عمرة 5 رمضان" data-wow-delay="0.3s">
+                    <div class="card-img">
+                        <img src="5.jpg" alt="عمرة 5 رمضان" class="program-image">
+                        <div class="card-overlay">
+                            <span class="duration">5 رمضان</span>
+                        </div>
+                        <button class="zoom-btn" data-image="5.jpg">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <h3>عمرة 5 رمضان</h3>
+                        <p class="card-desc">برنامج مخصص للخمسة الأوائل من رمضان</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-hotel"></i> إقامة متميزة</span>
+                            <span><i class="fas fa-car"></i> نقل مباشر</span>
+                            <span><i class="fas fa-heart"></i> رعاية صحية</span>
+                        </div>
+                        <a href="#" class="card-btn book-btn" data-program-index="3">
+                            احجز الآن <i class="fas fa-calendar-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- برنامج 4 -->
+                <div class="program-card animate__animated animate__fadeInUp" data-program="عمرة 8 أيام" data-wow-delay="0.4s">
+                    <div class="card-img">
+                        <img src="8.jpg" alt="عمرة 8 أيام" class="program-image">
+                        <div class="card-overlay">
+                            <span class="duration">8 أيام</span>
+                        </div>
+                        <button class="zoom-btn" data-image="8.jpg">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <h3>عمرة 8 أيام</h3>
+                        <p class="card-desc">رحلة قصيرة ومكثفة</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-hotel"></i> فنادق قريبة</span>
+                            <span><i class="fas fa-car"></i> نقل يومي</span>
+                            <span><i class="fas fa-clock"></i> جدول مرن</span>
+                        </div>
+                        <a href="#" class="card-btn book-btn" data-program-index="4">
+                            احجز الآن <i class="fas fa-calendar-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- برنامج 5 -->
+                <div class="program-card animate__animated animate__fadeInUp" data-program="عمرة 15 يوم" data-wow-delay="0.5s">
+                    <div class="card-img">
+                        <img src="15.jpg" alt="عمرة 15 يوم" class="program-image">
+                        <div class="card-overlay">
+                            <span class="duration">15 يوم</span>
+                        </div>
+                        <button class="zoom-btn" data-image="15.jpg">
+                            <i class="fas fa-expand-alt"></i>
+                        </button>
+                    </div>
+                    <div class="card-content">
+                        <h3>عمرة 15 يوم</h3>
+                        <p class="card-desc">رحلة متكاملة وشاملة</p>
+                        <div class="card-features">
+                            <span><i class="fas fa-hotel"></i> إقامة فاخرة</span>
+                            <span><i class="fas fa-car"></i> نقل خاص</span>
+                            <span><i class="fas fa-star"></i> خدمات VIP</span>
+                        </div>
+                        <a href="#" class="card-btn book-btn" data-program-index="5">
+                            احجز الآن <i class="fas fa-calendar-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نافذة الحجز -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">حجز برنامج عمرة</h2>
+            <div id="modal-body">
+                <!-- سيتم ملء المحتوى ديناميكياً عبر JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة تكبير الصورة -->
+    <div id="image-modal" class="image-modal">
+        <span class="close-image-modal">&times;</span>
+        <img class="image-modal-content" id="zoomed-image">
+    </div>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header animate__animated animate__fadeInUp">
+                <h2 class="section-title">من نحن</h2>
+                <p class="section-subtitle">شركة سبوت ترافل - خبرة تمتد لأكثر من 15 عاماً</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text animate__animated animate__fadeInLeft">
+                    <div class="about-company">
+                        <h3><i class="fas fa-star"></i> شركة سبوت ترافل</h3>
+                        <p>نحن شركة رائدة في مجال السياحة الدينية، نقدم خدمات حجوزات العمرة منذ عام 2008. نتميز بتقديم أفضل الخدمات لعملائنا الكرام بأعلى معايير الجودة والاحترافية.</p>
+                        
+                        <div class="achievements">
+                            <div class="achievement-item">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h4>+5000 عميل</h4>
+                                    <p>عميل سعيد</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div>
+                                    <h4>15+ سنة</h4>
+                                    <p>خبرة في المجال</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <h4>50+ برنامج</h4>
+                                    <p>برنامج عمرة مميز</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="features">
+                            <h4><i class="fas fa-check-circle"></i> مميزاتنا:</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> أسعار تنافسية ومناسبة للجميع</li>
+                                <li><i class="fas fa-check"></i> إقامة في فنادق فاخرة قريبة من الحرمين</li>
+                                <li><i class="fas fa-check"></i> فريق مرافقين محترفين ومؤهلين</li>
+                                <li><i class="fas fa-check"></i> خدمات نقل مريحة وآمنة</li>
+                                <li><i class="fas fa-check"></i> برامج متنوعة تناسب جميع الميزانيات</li>
+                                <li><i class="fas fa-check"></i> رعاية طبية على مدار الساعة</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image animate__animated animate__fadeInRight">
+                    <div class="image-frame">
+                        <i class="fas fa-kaaba"></i>
+                        <div class="frame-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- معلومات الشركة -->
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="logo.jpg" alt="Spot Travel Logo">
+                        <div class="logo-text">
+                            <h3>Spot Travel</h3>
+                            <p>شركة سبوت ترافل للسياحة والسفر</p>
+                        </div>
+                    </div>
+                    <p class="company-desc">شركة رائدة في مجال السياحة الدينية، نقدم أفضل برامج العمرة بجودة عالية وخدمة مميزة.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1BrmT61ovP/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- أرقام الاتصال -->
+                <div class="footer-contact">
+                    <h3>اتصل بنا</h3>
+                    <div class="contact-numbers">
+                        <div class="number-row">
+                            <a href="tel:01556734500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01556734500
+                            </a>
+                            <a href="tel:01554046500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01554046500
+                            </a>
+                            <a href="tel:01553038500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01553038500
+                            </a>
+                        </div>
+                        <div class="number-row">
+                            <a href="tel:01558238500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01558238500
+                            </a>
+                            <a href="tel:01553034500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01553034500
+                            </a>
+                            <a href="tel:01556069500" class="contact-number">
+                                <i class="fas fa-phone"></i> 01556069500
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-address">
+                        <div class="address-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>العنوان الرئيسي:</h4>
+                                <p>برج العرب الجديدة مول تاون 1 أمام سيتي مول</p>
+                            </div>
+                        </div>
+                        <div class="address-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>فرع الإسكندرية:</h4>
+                                <p>21 طريق الجيش كامب شيزار على البحر</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- حقوق النشر -->
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>جميع الحقوق محفوظة &copy; 2026 <span>Spot Travel</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/201123989773" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
